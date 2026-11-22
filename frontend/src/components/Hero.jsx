@@ -46,7 +46,7 @@ function Hero() {
               View Projects
             </a>
             <a
-              href="/Resume_Bhumi Saraogi.pdf"
+              href="/Bhumi Saraogi Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn--ghost"
