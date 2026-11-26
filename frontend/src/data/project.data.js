@@ -6,7 +6,7 @@ import airlinePassengerSatisfaction from "../assets/airline.png";
 import ikea from "../assets/IKEA.png";
 import nykaaCampaign from "../assets/nykaaCampaign.png";
 import driverPerformance from "../assets/Rapido.png";
-import youtube from "../assets/youtube.png";
+import youtube from "../assets/Youtube.png";
 
 const projects = [
   {
