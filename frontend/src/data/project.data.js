@@ -6,6 +6,7 @@ import airlinePassengerSatisfaction from "../assets/airline.png";
 import ikea from "../assets/IKEA.png";
 import nykaaCampaign from "../assets/nykaaCampaign.png";
 import driverPerformance from "../assets/Rapido.png";
+import youtube from "../assets/youtube.png";
 
 const projects = [
   {
@@ -61,6 +62,25 @@ const projects = [
   source: "https://github.com/bhumi110/Rapido-Drive-Performance-Earning-Intelligence.git",
   demo: "",
 },
+
+{
+  id: 4,
+  title: "YouTube Global Market Intelligence & Content Performance Analysis",
+  year: "2026",
+  kpi: { value: "1.33M", label: "Trending appearances analysed" },
+  summary:
+    "Global content and market intelligence across five countries: exploring category popularity, audience engagement, cross-market reach and trending patterns.",
+  highlights: [
+    "Combined 1.33M+ historical YouTube Trending records across India, USA, Great Britain, Japan and Canada using SQL Server, integrating category metadata through Python-based JSON-to-CSV conversion.",
+    "Performed SQL-based exploratory data analysis on 189K+ unique videos, calculating like, comment and engagement rates to examine category performance, market differences and cross-country reach.",
+    "Built an interactive Power BI dashboard with DAX KPIs, slicers and trend visualizations, revealing that Entertainment accounted for 26.8% of trending appearances and only 21.76% of videos trended in multiple countries."
+  ],
+  tech: ["SQL Server", "Python", "Power BI", "DAX"],
+  image: youtube,
+  source: "https://github.com/bhumi110/YouTube-Content-Performance-Analysis.git",
+  demo: "",
+},
+
 
 ];
 
